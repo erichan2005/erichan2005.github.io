@@ -14,24 +14,41 @@ body {
     padding: 2rem;
 }
 
+header {
+    margin-bottom: 2rem;
+    color: teal;
+    font-size: 2rem;
+}
+
 .project {
     background-color: #fff;
     padding: 1.5rem;
     border-radius: 6px;
     margin-bottom: 1.5rem;
-    border: 1px solid #ddd
+    border: 1px solid #ddd;
 }
 
 nav ul, .tech-list {
     list-style: none;
     display: flex;
-    gap: 1.5rem;
 }
 
-tech-list li {
+nav ul {
+    gap: 1.5rem;
+
+}
+
+.tech-list {
+
+    gap: 0.5rem;
+    flex-wrap: wrap;
+  
+}
+
+.tech-list li {
+    border-radius: 999px;
     background-color: #f4f4f4;
     padding: 0.25rem 0.75rem;
-    border-radius: 5px;
     font-size: 0.85rem;
 }
 
@@ -42,4 +59,15 @@ section {
 a {
     color: purple;
     text-decoration: none;
+}
+
+@media (max-width: 600px) {
+    body {
+        padding: 1rem;
+    }
+    
+    h1 {
+        font-size: 1.5rem;
+    }
+
 }
